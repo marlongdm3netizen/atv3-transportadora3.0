@@ -1,0 +1,187 @@
+/*
+RESET GERAL
+Remove margens e espaçamentos padrões do navegador
+e melhora o cálculo de tamanho dos elementos
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+CORPO DO SITE
+background-color: #ffffff
+Define fundo branco para deixar o sistema limpo
+e profissional
+
+font-family
+Define a fonte padrão do sistema
+*/
+
+body {
+    background-color: #020202;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*
+CABEÇALHO
+box-shadow
+Cria sombra abaixo do header para dar profundidade
+rgba(0,0,0,0.1)
+Preto com transparência leve
+*/
+
+header {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/*
+BANNER PRINCIPAL
+background: linear-gradient
+Cria um degradê moderno
+
+#0d6efd
+Azul Bootstrap principal
+
+#003566
+Azul escuro mais elegante
+
+color: white
+Texto branco para contraste
+
+border-radius
+Arredonda os cantos
+
+margin-bottom
+Cria espaço abaixo do banner
+*/
+
+.banner {
+    background: linear-gradient(135deg, #0d6efd, #003566);
+    color: white;
+    padding: 60px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/*
+TÍTULO DO BANNER
+font-size
+Aumenta o tamanho do texto principal
+*/
+
+.banner h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/*
+CARDS
+transition
+Suaviza animações
+
+border-radius
+Deixa os cards arredondados
+*/
+
+.card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+/*
+EFEITO HOVER NOS CARDS
+transform: translateY(-8px)
+Faz o card subir levemente ao passar o mouse
+*/
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/*
+FORMULÁRIO
+max-width
+Limita largura máxima do formulário
+
+margin: auto
+Centraliza o formulário
+*/
+
+.formulario-container {
+    max-width: 700px;
+    margin: auto;
+}
+
+/*
+STATUS PENDENTE
+color: red
+Vermelho representa atenção/pendente
+*/
+
+.status-pendente {
+    color: red;
+    font-weight: bold;
+}
+
+/*
+STATUS EM ROTA
+color: orange
+Laranja representa processo/andamento
+*/
+
+.status-rota {
+    color: orange;
+    font-weight: bold;
+}
+
+/*
+STATUS ENTREGUE
+color: green
+Verde representa sucesso/concluído
+*/
+
+.status-entregue {
+    color: green;
+    font-weight: bold;
+}
+
+/*
+TABELA
+border-radius
+Arredonda cantos
+
+overflow: hidden
+Impede elementos ultrapassarem as bordas
+*/
+
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/*
+RESPONSIVIDADE
+Ativa quando a tela for menor que 768px
+
+padding menor
+Melhora visual no celular
+
+font-size menor
+Evita textos gigantes em telas pequenas
+*/
+
+@media(max-width: 768px) {
+
+    .banner {
+        padding: 30px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+
+}

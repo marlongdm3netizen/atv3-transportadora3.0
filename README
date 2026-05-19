@@ -1,0 +1,41 @@
+# Transportadora GDM
+
+Sistema web simples para gerenciamento de entregas desenvolvido com:
+
+- HTML
+- CSS
+- JavaScript
+- Bootstrap 5
+- LocalStorage
+
+O projeto simula um sistema interno de uma transportadora, permitindo cadastrar, visualizar, buscar e atualizar entregas.
+
+
+# Objetivo do Projeto
+
+O sistema foi criado com objetivo educacional para praticar:
+
+- Estruturação de projetos Front-End
+- Manipulação do DOM
+- Armazenamento Local
+- Responsividade
+- Interface com Bootstrap
+- Organização de arquivos
+- Lógica em JavaScript
+
+# Estrutura do Projeto
+
+TRANSPORTADORA/
+
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── CadastroEncomenda.html
+├── index.html
+├── ParaEntrega.html
+│
+└── README.md
